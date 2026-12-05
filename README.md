@@ -141,3 +141,7 @@ install in place. Moving to the fixed key requires one last clean install:
    filenames as titles and regenerated thumbnails (your hand-picked
    representative frames from before cannot be recovered).
 3. Install Fotolocale 1.4 from its repo; the vault bridge needs both.
+
+## Collaborators
+
+Claude
